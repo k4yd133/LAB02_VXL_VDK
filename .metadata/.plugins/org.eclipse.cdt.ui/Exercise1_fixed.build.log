@@ -1,0 +1,22 @@
+09:06:31 **** Incremental Build of configuration Debug for project Exercise1_fixed ****
+make -j4 all 
+arm-none-eabi-gcc -o "Exercise1_fixed.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\tuhoang\LAB2_EX\Exercise1_fixed\STM32F103C6UX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Exercise1_fixed.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Exercise1_fixed.elf
+ 
+arm-none-eabi-size   Exercise1_fixed.elf 
+arm-none-eabi-objdump -h -S  Exercise1_fixed.elf  > "Exercise1_fixed.list"
+arm-none-eabi-objcopy  -O ihex  Exercise1_fixed.elf  "Exercise1_fixed.hex"
+arm-none-eabi-objcopy  -O binary  Exercise1_fixed.elf  "Exercise1_fixed.bin"
+   text	   data	    bss	    dec	    hex	filename
+   7188	     96	   1648	   8932	   22e4	Exercise1_fixed.elf
+Finished building: default.size.stdout
+ 
+Finished building: Exercise1_fixed.hex
+Finished building: Exercise1_fixed.bin
+ 
+ 
+Finished building: Exercise1_fixed.list
+ 
+
+09:06:34 Build Finished. 0 errors, 0 warnings. (took 2s.591ms)
+

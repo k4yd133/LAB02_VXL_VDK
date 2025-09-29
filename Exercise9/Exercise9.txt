@@ -1,0 +1,108 @@
+Configuration	Exercise9
+STM32CubeMX 	6.3.0
+Date	09/29/2025
+MCU	STM32F103C6Ux
+
+
+
+PERIPHERALS	MODES	FUNCTIONS	PINS
+SYS	No Debug	SYS_VS_ND	VP_SYS_VS_ND
+SYS	SysTick	SYS_VS_Systick	VP_SYS_VS_Systick
+TIM2	Internal Clock	TIM2_VS_ClockSourceINT	VP_TIM2_VS_ClockSourceINT
+
+
+
+Pin Nb	PINs	FUNCTIONs	LABELs
+12	PA2	GPIO_Output	ENM0
+13	PA3	GPIO_Output	ENM1
+14	PA4	GPIO_Output	DOT
+15	PA5	GPIO_Output	led_red
+16	PA6	GPIO_Output	EN0
+17	PA7	GPIO_Output	EN1
+18	PB0	GPIO_Output	a
+19	PB1	GPIO_Output	b
+20	PB2	GPIO_Output	c
+21	PB10	GPIO_Output	ROW2
+22	PB11	GPIO_Output	ROW3
+25	PB12	GPIO_Output	ROW4
+26	PB13	GPIO_Output	ROW5
+27	PB14	GPIO_Output	ROW6
+28	PB15	GPIO_Output	ROW7
+29	PA8	GPIO_Output	EN2
+30	PA9	GPIO_Output	EN3
+31	PA10	GPIO_Output	ENM2
+32	PA11	GPIO_Output	ENM3
+33	PA12	GPIO_Output	ENM4
+34	PA13	GPIO_Output	ENM5
+37	PA14	GPIO_Output	ENM6
+38	PA15	GPIO_Output	ENM7
+39	PB3	GPIO_Output	d
+40	PB4	GPIO_Output	e
+41	PB5	GPIO_Output	f
+42	PB6	GPIO_Output	g
+45	PB8	GPIO_Output	ROW0
+46	PB9	GPIO_Output	ROW1
+PERIPHERALS	MODES	FUNCTIONS	PINS
+SYS	No Debug	SYS_VS_ND	VP_SYS_VS_ND
+SYS	SysTick	SYS_VS_Systick	VP_SYS_VS_Systick
+TIM2	Internal Clock	TIM2_VS_ClockSourceINT	VP_TIM2_VS_ClockSourceINT
+
+
+
+Pin Nb	PINs	FUNCTIONs	LABELs
+12	PA2	GPIO_Output	ENM0
+13	PA3	GPIO_Output	ENM1
+14	PA4	GPIO_Output	DOT
+15	PA5	GPIO_Output	led_red
+16	PA6	GPIO_Output	EN0
+17	PA7	GPIO_Output	EN1
+18	PB0	GPIO_Output	a
+19	PB1	GPIO_Output	b
+20	PB2	GPIO_Output	c
+21	PB10	GPIO_Output	ROW2
+22	PB11	GPIO_Output	ROW3
+25	PB12	GPIO_Output	ROW4
+26	PB13	GPIO_Output	ROW5
+27	PB14	GPIO_Output	ROW6
+28	PB15	GPIO_Output	ROW7
+29	PA8	GPIO_Output	EN2
+30	PA9	GPIO_Output	EN3
+31	PA10	GPIO_Output	ENM2
+32	PA11	GPIO_Output	ENM3
+33	PA12	GPIO_Output	ENM4
+34	PA13	GPIO_Output	ENM5
+37	PA14	GPIO_Output	ENM6
+38	PA15	GPIO_Output	ENM7
+39	PB3	GPIO_Output	d
+40	PB4	GPIO_Output	e
+41	PB5	GPIO_Output	f
+42	PB6	GPIO_Output	g
+45	PB8	GPIO_Output	ROW0
+46	PB9	GPIO_Output	ROW1
+
+
+
+SOFTWARE PROJECT
+
+Project Settings : 
+Project Name : Exercise9
+Project Folder : C:\Users\tuhoang\LAB2_EX\Exercise9
+Toolchain / IDE : STM32CubeIDE
+Firmware Package Name and Version : STM32Cube FW_F1 V1.8.6
+
+
+Code Generation Settings : 
+STM32Cube MCU packages and embedded software packs : Copy only the necessary library files
+Generate peripheral initialization as a pair of '.c/.h' files per peripheral : No
+Backup previously generated files when re-generating : No
+Delete previously generated files when not re-generated : Yes
+Set all free pins as analog (to optimize the power consumption) : No
+
+
+Toolchains Settings : 
+Compiler Optimizations : 
+
+
+
+
+

@@ -1,0 +1,16 @@
+main.c:69:6:shiftLeftMatrix	16	static
+main.c:76:6:clearMatrixColumn	8	static
+main.c:84:6:updateLEDMatrix	24	static
+main.c:119:6:display7SEG	16	static
+main.c:138:8:updateClockBuffer	4	static
+main.c:155:8:setTimer2	16	static
+main.c:160:8:setTimer0	16	static
+main.c:165:8:setTimer1	16	static
+main.c:171:8:timer_run	4	static
+main.c:192:5:main	8	static
+main.c:273:6:SystemClock_Config	72	static
+main.c:309:13:MX_TIM2_Init	32	static
+main.c:354:13:MX_GPIO_Init	32	static
+main.c:403:6:update7SEG	16	static
+main.c:432:6:HAL_TIM_PeriodElapsedCallback	16	static
+main.c:443:6:Error_Handler	4	static,ignoring_inline_asm
